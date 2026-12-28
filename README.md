@@ -59,6 +59,10 @@ python3 -m json.tool manifest.json >/dev/null
 
 这是 Manifest V3 扩展。核心逻辑位于 `background.js`，工具栏面板位于 `popup.*`，提醒窗口位于 `reminder.*`。修改后在扩展管理页刷新即可重新加载。
 
+## Agent Skill
+
+支持 [Agent Skills](https://agentskills.io/home) 的助手可读取 [skills/desksight/SKILL.md](skills/desksight/SKILL.md)，以获得安装、20 分钟设置、测试提醒、故障排查和隐私边界的简明操作指南。克隆或下载本仓库后，向助手提供该 `SKILL.md` 路径，或在支持 Skill 自动发现的环境中从仓库根目录加载 `skills/desksight`；该 Skill 不会绕过 Chrome 开发者模式、系统通知或浏览器交互权限。
+
 ## 许可证
 
 [MIT](LICENSE) © 2026 Mrs.Wu
