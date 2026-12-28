@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "DeskSight · 活动与护眼提醒",
+  "description": "按设定间隔提醒起身活动、放松眼睛，并记录今天完成次数。",
+  "version": "1.0.0",
+  "permissions": ["alarms", "notifications", "storage", "windows"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "活动与护眼提醒",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon128.png",
+      "48": "icon128.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon128.png",
+    "48": "icon128.png",
+    "128": "icon128.png"
+  }
+}

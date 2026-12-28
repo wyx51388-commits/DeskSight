@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>活动与护眼提醒</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <div>
+          <h1>活动与护眼提醒</h1>
+          <p id="statusText">正在读取状态...</p>
+        </div>
+        <label class="switch" aria-label="开启提醒">
+          <input id="enabled" type="checkbox">
+          <span></span>
+        </label>
+      </header>
+
+      <section class="stats">
+        <div>
+          <span class="label">今天完成</span>
+          <strong id="completedToday">0</strong>
+        </div>
+        <div>
+          <span class="label">提醒间隔</span>
+          <strong><span id="intervalText">30</span> 分钟</strong>
+        </div>
+      </section>
+
+      <section class="field">
+        <div>
+          <label for="interval">提醒间隔</label>
+          <p class="next-line">下次提醒：<span id="nextReminder">计算中</span></p>
+        </div>
+        <select id="interval">
+          <option value="1">1 分钟测试</option>
+          <option value="20">20 分钟</option>
+          <option value="30">30 分钟</option>
+          <option value="45">45 分钟</option>
+          <option value="60">60 分钟</option>
+        </select>
+      </section>
+
+      <section class="tips">
+        <h2>这次休息做什么</h2>
+        <ul>
+          <li>起身走动，转动肩颈。</li>
+          <li>拉伸手臂、腰背和腿部。</li>
+          <li>看向远处，眨眼放松。</li>
+          <li>闭眼深呼吸 3 次。</li>
+        </ul>
+      </section>
+
+      <section class="actions">
+        <button id="complete" class="primary">我已完成一次</button>
+        <button id="oneMinuteTest">开始 1 分钟验证</button>
+        <button id="test">立即测试提醒</button>
+        <button id="reset">重置今天次数</button>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
